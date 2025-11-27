@@ -1,0 +1,9 @@
+STRUK PESANAN
+-------------------------
+Nasi Goreng Spesial x1 -> Rp. 30000,00
+Es Teh Manis x1 -> Rp. 24000,00
+-------------------------
+SUBTOTAL: Rp. 54000,00
+KODE PROMO: IJAZAHJOKOWI
+POTONGAN: Rp. 10800,00
+TOTAL SETELAH POTONGAN: Rp. 43200,00

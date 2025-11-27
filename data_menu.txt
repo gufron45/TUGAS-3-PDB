@@ -1,0 +1,11 @@
+Makanan|Nasi Goreng Spesial|30000.0|Makanan|makanan berat
+Makanan|Mie Goreng Singapura|35000.0|Makanan|makanan berat
+Makanan|Soto Ayam Wagyu|50000.0|Makanan|makanan berat
+Minuman|Es Jeruk Belanda|15000.0|Minuman|minuman dingin
+Minuman|Es Teh Manis|24000.0|Minuman|minuman dingin
+Diskon|Promo DEDEGANTENG|0.0|Diskon|DEDEGANTENG|35.0
+Diskon|Promo IJAZAHJOKOWI|0.0|Diskon|IJAZAHJOKOWI|20.0
+Makanan|French Fries|15000.0|Makanan|Snack
+Minuman|Kopi Pait|24000.0|Minuman|minuman hangat
+Diskon|Promo DEDEGANTENG|0.0|Diskon|DEDEGANTENG|35.0
+Diskon|Promo IJAZAHJOKOWI|0.0|Diskon|IJAZAHJOKOWI|20.0
