@@ -15,9 +15,6 @@ public class Main {
             System.out.println("Gagal memuat menu: " + e.getMessage());
         }
 
-        menu.tambahMenu(new Diskon("Promo DEDEGANTENG", 0, "DEDEGANTENG", 35));
-        menu.tambahMenu(new Diskon("Promo IJAZAHJOKOWI", 0, "IJAZAHJOKOWI", 20));
-
         boolean running = true;
         while (running) {
             System.out.println("\n=== APLIKASI RESTORAN ===");
